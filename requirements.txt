@@ -1,0 +1,9 @@
+youpandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+mlxtend
+jupyter
+nbformat
+nbclient
